@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Node
+node_modules/
+dist/
+.next/
+.vercel/
+# SQL Server and bulk data
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.trn
+*.csv
+*.parquet
+*.xlsx
+*.zip
+# Local files
+Old/
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
