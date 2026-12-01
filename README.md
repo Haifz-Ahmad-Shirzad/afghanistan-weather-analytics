@@ -57,8 +57,8 @@ Bronze preserves source data; Silver validates, cleans, audits and deduplicates 
 | [Design](Design/) | Draw.io database models, including historical diagrams |
 | [Visualization](Visualization/) | SQL views and validation; Excel workbook not included |
 | [docs](docs/) | Engineering documentation |
-| [frontend](frontend/) | Planned web interface |
-| [backend](backend/) | Planned API |
+| [frontend](frontend/) | React dashboard MVP source |
+| [backend](backend/) | FastAPI MVP source |
 
 Academic migration commit: [1178477](https://github.com/Haifz-Ahmad-Shirzad/afghanistan-weather-analytics/commit/1178477b0783f09ee36b06a44a58b81e531684a4). The migration included 72 SQL scripts, 13 Python scripts, six diagrams and four reference datasets.
 
@@ -86,11 +86,12 @@ These commands prepare the Python environment only. They do not create or popula
 | Excel dashboard | Previously implemented locally; workbook excluded |
 | Fresh database reconstruction | Not verified |
 | Automated CI | Planned |
-| Web dashboard and API | Planned |
+| Web dashboard and API | MVP source implemented; runtime untested |
 | Cloud deployment | Not deployed |
 
 ## Documentation
 
+- [Web development and startup](docs/web-development.md)
 - [Execution order and safety gates](docs/execution-order.md)
 - [Documentation index](docs/README.md)
 - [Architecture](docs/architecture.md)
