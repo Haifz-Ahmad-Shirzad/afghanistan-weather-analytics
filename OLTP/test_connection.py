@@ -1,15 +1,16 @@
+import os
 
 import pyodbc
 
 # Replace with your actual SSMS server name
-SERVER = r"localhost\SQLSERVER"
-DATABASE = "AfghanistanWeatherOLTP"
+SERVER = os.getenv("WEATHER_SQL_SERVER", "localhost")
+DATABASE = os.getenv("WEATHER_SQL_DATABASE", "AfghanistanWeatherOLTP")
 
 print("Available ODBC drivers:")
 print(pyodbc.drivers())
 
 connection = pyodbc.connect(
-    "DRIVER={ODBC Driver 17 for SQL Server};"
+    f"DRIVER={{{os.getenv('WEATHER_SQL_DRIVER', 'ODBC Driver 17 for SQL Server')}}};"
     f"SERVER={SERVER};"
     f"DATABASE={DATABASE};"
     "Trusted_Connection=yes;"

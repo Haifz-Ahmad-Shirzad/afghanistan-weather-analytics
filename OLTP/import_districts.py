@@ -1,3 +1,4 @@
+import os
 
 import json
 import csv
@@ -16,8 +17,8 @@ PROVINCES_CSV = DATA_DIR / "all-flat.csv"
 OUTPUT_CSV = DATA_DIR / "afghanistan_districts.csv"
 
 # Change this to your actual SSMS server name.
-SERVER = r"Hafiz-Ahmad-PC"
-DATABASE = "AfghanistanWeatherOLTP"
+SERVER = os.getenv("WEATHER_SQL_SERVER", "localhost")
+DATABASE = os.getenv("WEATHER_SQL_DATABASE", "AfghanistanWeatherOLTP")
 
 EXPECTED_DISTRICTS = 401
 EXPECTED_PROVINCES = 34

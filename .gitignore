@@ -41,3 +41,5 @@ Thumbs.db
 !/OLTP/DataGenerationV2/reference/weather_stations_reference.csv
 '@ | Add-Content -LiteralPath "$Destination\.gitignore"
 
+# Incomplete analytical exports
+*.partial

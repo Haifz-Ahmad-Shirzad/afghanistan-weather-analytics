@@ -1,3 +1,3 @@
 # Frontend
 
-Planned React + TypeScript dashboard with Tailwind CSS and Apache ECharts. Not implemented yet.
+React, TypeScript, Vite and Apache ECharts MVP. Responsive dashboard, theme toggle and API-backed filters. See [startup guide](../docs/web-development.md). Dependencies and build not tested yet.
