@@ -1,5 +1,6 @@
 # Documentation index
 
+- [Web development](web-development.md): MVP setup and deployment guidance.
 - [Execution order](execution-order.md): provisional script manifest and safety gates.
 - [Architecture](architecture.md): existing warehouse and proposed web extension.
 - [Migration](migration.md): preservation and migration procedure.
