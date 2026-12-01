@@ -1,0 +1,16 @@
+# Known issues
+
+Baseline: academic migration commit `1178477`.
+
+| Issue | Status / mitigation |
+|---|---|
+| Staging schema absent from warehouse initialization | Confirmed in DataWarehouse/01_Create_DW_Database.sql; investigate staging table creation and population before a fresh rebuild. |
+| Machine-specific SQL Server configuration | Confirmed in OLTP/DataGenerationV2/config.py; introduce portable configuration after reviewing all consumers. |
+| Fresh-install reproducibility | Not verified; test only on an isolated SQL Server instance with no academic databases. |
+| SQL whitespace warnings | Retained intentionally in the migration snapshot. |
+| Diagram and local-path privacy review | Final confirmation outstanding; review published history and remediate any sensitive material if discovered. |
+| Reference data provenance | Attribution documented; exact upstream revision not established. |
+| Excel dashboard and academic reports | Not included in the repository. |
+| Web application | Planned, not implemented or deployed. |
+
+Never run historical migration, truncate, load or backup scripts against the completed academic database without explicit review. Synthetic results are not official weather measurements.
