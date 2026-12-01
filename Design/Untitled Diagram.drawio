@@ -1,0 +1,96 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="5--J9W4TzAKKGEXNvJqy">
+    <mxGraphModel dx="1269" dy="859" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aKlb2BRLehYj11d5RgZ3-2" edge="1" parent="1" source="ls1_19zsZG8fJRxbFLBg-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="ls1_19zsZG8fJRxbFLBg-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="60" />
+              <mxPoint x="440" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-14" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Province" vertex="1">
+          <mxGeometry height="110" width="160" x="50" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-15" parent="ls1_19zsZG8fJRxbFLBg-14" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="province_id (PK)&lt;div&gt;province_name&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-21" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="District" vertex="1">
+          <mxGeometry height="120" width="160" x="370" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-22" parent="ls1_19zsZG8fJRxbFLBg-21" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="district_id (PK)&lt;div&gt;district_name&lt;/div&gt;&lt;div&gt;province_id (FK)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-23" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Weather Station" vertex="1">
+          <mxGeometry height="159" width="160" x="90" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-24" parent="ls1_19zsZG8fJRxbFLBg-23" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="station_id (PK)&lt;div&gt;station_name&lt;/div&gt;&lt;div&gt;latitude&lt;/div&gt;&lt;div&gt;longtitude&lt;/div&gt;&lt;div&gt;elevation&lt;/div&gt;&lt;div&gt;district_id (FK)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="109" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-26" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Weather Obervation" vertex="1">
+          <mxGeometry height="190" width="160" x="550" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-27" parent="ls1_19zsZG8fJRxbFLBg-26" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="observation_id (PK)&lt;div&gt;observation_DateTime&lt;/div&gt;&lt;div&gt;wind_speed&lt;/div&gt;&lt;div&gt;humidity&lt;/div&gt;&lt;div&gt;temperature&lt;/div&gt;&lt;div&gt;atmospheric_pressure&lt;/div&gt;&lt;div&gt;rainfall&lt;/div&gt;&lt;div&gt;station_id (FK)&lt;/div&gt;&lt;div&gt;condition_id (FK)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-28" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Weather Condition" vertex="1">
+          <mxGeometry height="110" width="160" x="40" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-29" parent="ls1_19zsZG8fJRxbFLBg-28" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="condition_id (PK)&lt;div&gt;condition_name&lt;/div&gt;&lt;div&gt;description&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-30" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Extreme Weather Event" vertex="1">
+          <mxGeometry height="150" width="160" x="650" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-31" parent="ls1_19zsZG8fJRxbFLBg-30" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="event_id (PK)&lt;div&gt;severity_level&lt;/div&gt;&lt;div&gt;description&lt;/div&gt;&lt;div&gt;observation_id (FK)&lt;/div&gt;&lt;div&gt;event_type_id(FK)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-32" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Extreme Event Type" vertex="1">
+          <mxGeometry height="120" width="160" x="345" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="ls1_19zsZG8fJRxbFLBg-33" parent="ls1_19zsZG8fJRxbFLBg-32" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="event_type_id (PK)&lt;div&gt;event_type_name&lt;/div&gt;&lt;div&gt;description&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="aKlb2BRLehYj11d5RgZ3-1" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="ls1_19zsZG8fJRxbFLBg-21" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="210" y="130" as="sourcePoint" />
+            <mxPoint x="310" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKlb2BRLehYj11d5RgZ3-10" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" x="-0.003" as="geometry">
+            <mxPoint x="250" y="280" as="sourcePoint" />
+            <mxPoint x="550" y="380.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKlb2BRLehYj11d5RgZ3-11" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="ls1_19zsZG8fJRxbFLBg-27" value="">
+          <mxGeometry height="100" relative="1" width="100" x="-0.0314" as="geometry">
+            <mxPoint x="200" y="520" as="sourcePoint" />
+            <mxPoint x="540" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKlb2BRLehYj11d5RgZ3-13" edge="1" parent="1" source="ls1_19zsZG8fJRxbFLBg-26" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="550" y="750" as="sourcePoint" />
+            <mxPoint x="650" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKlb2BRLehYj11d5RgZ3-14" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="510" y="810" as="sourcePoint" />
+            <mxPoint x="650" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKlb2BRLehYj11d5RgZ3-15" edge="1" parent="1" source="ls1_19zsZG8fJRxbFLBg-22" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERoneToMany;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="ls1_19zsZG8fJRxbFLBg-23" value="">
+          <mxGeometry height="100" relative="1" width="100" x="-0.2624" as="geometry">
+            <mxPoint x="310" y="280" as="sourcePoint" />
+            <mxPoint x="310" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

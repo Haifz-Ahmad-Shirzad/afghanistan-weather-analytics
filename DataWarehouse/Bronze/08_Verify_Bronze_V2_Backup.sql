@@ -1,0 +1,8 @@
+USE master;
+GO
+
+RESTORE VERIFYONLY
+FROM DISK =
+N'C:\DWBackups\AfghanistanWeatherDW_Bronze_V2_20261129_215439.bak'
+WITH CHECKSUM;
+GO

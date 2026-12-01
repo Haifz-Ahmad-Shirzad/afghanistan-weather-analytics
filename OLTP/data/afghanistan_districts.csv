@@ -1,0 +1,402 @@
+﻿source_district_id,source_province_id,province_name,district_name
+AF1705,AF17,Badakhshan,Khash
+AF2002,AF20,Samangan,Hazrat-e-Sultan
+AF0501,AF05,Logar,Pul-e-Alam
+AF1202,AF12,Paktika,Mata Khan
+AF2206,AF22,Sar-e-Pul,Gosfandi
+AF1310,AF13,Paktya,Chamkani
+AF1712,AF17,Badakhshan,Shuhada
+AF1602,AF16,Nuristan,Waygal
+AF2113,AF21,Balkh,Kaldar
+AF0807,AF08,Panjsher,Paryan
+AF2804,AF28,Jawzjan,Mingajik
+AF2709,AF27,Kandahar,Ghorak
+AF2402,AF24,Daykundi,Shahrestan
+AF2116,AF21,Balkh,Sharak-e-Hayratan
+AF2506,AF25,Uruzgan,Chinarto
+AF2704,AF27,Kandahar,Panjwayi
+AF2306,AF23,Ghor,Shahrak
+AF3309,AF33,Farah,Lash-e-Juwayn
+AF0307,AF03,Parwan,Ghorband
+AF2902,AF29,Faryab,Pashtun Kot
+AF2105,AF21,Balkh,Marmul
+AF1905,AF19,Kunduz,Imam Sahib
+AF1411,AF14,Khost,Spera
+AF3212,AF32,Hirat,Obe
+AF1509,AF15,Kunar,Chawkay
+AF0115,AF01,Kabul,Surobi
+AF3013,AF30,Hilmand,Deh-e-Shu
+AF1106,AF11,Ghazni,Jaghatu
+AF1711,AF17,Badakhshan,Teshkan
+AF2403,AF24,Daykundi,Ashtarlay
+AF2304,AF23,Ghor,Charsadra
+AF2001,AF20,Samangan,Aybak
+AF1604,AF16,Nuristan,Nurgaram
+AF1513,AF15,Kunar,Chapa Dara
+AF1410,AF14,Khost,Qalandar
+AF1112,AF11,Ghazni,Giro
+AF0403,AF04,Maidan Wardak,Jalrez
+AF1104,AF11,Ghazni,Waghaz
+AF2505,AF25,Uruzgan,Khas Uruzgan
+AF1708,AF17,Badakhshan,Kohistan
+AF0108,AF01,Kabul,Mir Bacha Kot
+AF2405,AF24,Daykundi,Kiti
+AF0201,AF02,Kapisa,Mahmood-e-Raqi
+AF2507,AF25,Uruzgan,Gizab
+AF1412,AF14,Khost,Shamal
+AF1307,AF13,Paktya,Jaji
+AF0602,AF06,Nangarhar,Behsud
+AF1308,AF13,Paktya,Lija Ahmad Khel
+AF2610,AF26,Zabul,Shamul Zayi
+AF0617,AF06,Nangarhar,Muhmand Dara
+AF1113,AF11,Ghazni,Ab Band
+AF2811,AF28,Jawzjan,Darzab
+AF3208,AF32,Hirat,Gulran
+AF1803,AF18,Takhar,Baharak
+AF2705,AF27,Kandahar,Zheray
+AF2607,AF26,Zabul,Daychopan
+AF1503,AF15,Kunar,Watapur
+AF1114,AF11,Ghazni,Jaghuri
+AF3402,AF34,Nimroz,Kang
+AF1309,AF13,Paktya,Jani Khel
+AF1605,AF16,Nuristan,Duab
+AF3203,AF32,Hirat,Guzara
+AF0112,AF01,Kabul,Farza
+AF0106,AF01,Kabul,Shakar Dara
+AF1413,AF14,Khost,Jaji Maydan
+AF0621,AF06,Nangarhar,Hesarak
+AF1726,AF17,Badakhshan,Koran Wa Monjan
+AF2409,AF24,Daykundi,Patoo
+AF0704,AF07,Laghman,Alingar
+AF1501,AF15,Kunar,Asad Abad
+AF0401,AF04,Maidan Wardak,Maydan Shahr
+AF1713,AF17,Badakhshan,Shahr-e-Buzorg
+AF2604,AF26,Zabul,Mizan
+AF3302,AF33,Farah,Pushtrod
+AF1404,AF14,Khost,Tani
+AF0909,AF09,Baghlan,Khwaja Hejran
+AF2713,AF27,Kandahar,Miyanshin
+AF1212,AF12,Paktika,Ziruk
+AF1813,AF18,Takhar,Warsaj
+AF2109,AF21,Balkh,Dawlat Abad
+AF1802,AF18,Takhar,Hazar Sumuch
+AF0914,AF09,Baghlan,Guzargah-e-Nur
+AF2101,AF21,Balkh,Mazar-e-Sharif
+AF1801,AF18,Takhar,Taloqan
+AF1603,AF16,Nuristan,Wama
+AF1710,AF17,Badakhshan,Jorm
+AF0203,AF02,Kapisa,Koh Band
+AF0105,AF01,Kabul,Deh Sabz
+AF3304,AF33,Farah,Qala-e-Kah
+AF2503,AF25,Uruzgan,Chora
+AF0701,AF07,Laghman,Mehtarlam
+AF2912,AF29,Faryab,Qurghan
+AF1804,AF18,Takhar,Bangi
+AF0308,AF03,Parwan,Koh-e-Safi
+AF1718,AF17,Badakhshan,Yamgan
+AF1606,AF16,Nuristan,Kamdesh
+AF3105,AF31,Badghis,Bala Murghab
+AF1213,AF12,Paktika,Nika
+AF0606,AF06,Nangarhar,Kuz Kunar
+AF0406,AF04,Maidan Wardak,Daymirdad
+AF1101,AF11,Ghazni,Ghazni
+AF1214,AF12,Paktika,Barmal
+AF0705,AF07,Laghman,Dawlatshah
+AF1725,AF17,Badakhshan,Zebak
+AF2911,AF29,Faryab,Qaram Qul
+AF0620,AF06,Nangarhar,Nazyan
+AF1304,AF13,Paktya,Shawak
+AF0306,AF03,Parwan,Salang
+AF0703,AF07,Laghman,Alishang
+AF0702,AF07,Laghman,Qarghayi
+AF3012,AF30,Hilmand,Baghran
+AF3201,AF32,Hirat,Hirat
+AF1219,AF12,Paktika,Turwo
+AF3307,AF33,Farah,Anar Dara
+AF2611,AF26,Zabul,Kakar
+AF0205,AF02,Kapisa,Nijrab
+AF3308,AF33,Farah,Bakwa
+AF0408,AF04,Maidan Wardak,Jaghatu
+AF3306,AF33,Farah,Bala Buluk
+AF0107,AF01,Kabul,Musahi
+AF2406,AF24,Daykundi,Miramor
+AF2115,AF21,Balkh,Zari
+AF0109,AF01,Kabul,Khak-e-Jabbar
+AF1805,AF18,Takhar,Chal
+AF1102,AF11,Ghazni,Wal-e-Muhammad-e-Shahid
+AF1514,AF15,Kunar,Nurgal
+AF0604,AF06,Nangarhar,Chaparhar
+AF1305,AF13,Paktya,Zadran
+AF0607,AF06,Nangarhar,Rodat
+AF2908,AF29,Faryab,Garzewan
+AF2904,AF29,Faryab,Almar
+AF1302,AF13,Paktya,Ahmadaba
+AF0802,AF08,Panjsher,Rukha
+AF3404,AF34,Nimroz,Char Burjak
+AF1211,AF12,Paktika,Urgun
+AF2806,AF28,Jawzjan,Khamyab
+AF1709,AF17,Badakhshan,Yawan
+AF1808,AF18,Takhar,Farkhar
+AF1903,AF19,Kunduz,Ali Abad
+AF3008,AF30,Hilmand,Sangin
+AF0609,AF06,Nangarhar,Bati Kot
+AF3301,AF33,Farah,Farah
+AF1105,AF11,Ghazni,Deh Yak
+AF3305,AF33,Farah,Shibkoh
+AF1303,AF13,Paktya,Zurmat
+AF1204,AF12,Paktika,Yahya Khel
+AF3106,AF31,Badghis,Jawand
+AF1716,AF17,Badakhshan,Warduj
+AF3311,AF33,Farah,Pur Chaman
+AF0613,AF06,Nangarhar,Kot
+AF2714,AF27,Kandahar,Shorabak
+AF0309,AF03,Parwan,Surkh-e-Parsa
+AF0305,AF03,Parwan,Jabal Saraj
+AF1208,AF12,Paktika,Gomal
+AF1311,AF13,Paktya,Dand Wa Patan
+AF2302,AF23,Ghor,DoLayna
+AF1109,AF11,Ghazni,Rashidan
+AF0803,AF08,Panjsher,Dara
+AF1116,AF11,Ghazni,Malistan
+AF3006,AF30,Hilmand,Garmser
+AF0104,AF01,Kabul,Bagrami
+AF1115,AF11,Ghazni,Muqur
+AF2309,AF23,Ghor,Tolak
+AF3004,AF30,Hilmand,Nahr-e-Saraj
+AF0101,AF01,Kabul,Kabul
+AF2005,AF20,Samangan,Ruy-e-Duab
+AF3003,AF30,Hilmand,Nawa-e-Barakzaiy
+AF0619,AF06,Nangarhar,Sherzad
+AF0615,AF06,Nangarhar,Achin
+AF2307,AF23,Ghor,Lal Wa Sarjangal
+AF2103,AF21,Balkh,Dehdadi
+AF0206,AF02,Kapisa,Tagab
+AF2111,AF21,Balkh,Char Bolak
+AF3001,AF30,Hilmand,Lashkargah
+AF1806,AF18,Takhar,Namak Ab
+AF0913,AF09,Baghlan,Khost Wa Fereng
+AF0618,AF06,Nangarhar,Lalpur
+AF0608,AF06,Nangarhar,Khogyani
+AF1209,AF12,Paktika,Jani Khel
+AF2805,AF28,Jawzjan,Qush Tepa
+AF2903,AF29,Faryab,Khwaja Sabz Posh
+AF1511,AF15,Kunar,Ghazi Abad
+AF2711,AF27,Kandahar,Spin Boldak
+AF1510,AF15,Kunar,Khas Kunar
+AF1816,AF18,Takhar,Chahab
+AF2401,AF24,Daykundi,Nili
+AF1904,AF19,Kunduz,Khan Abad
+AF1210,AF12,Paktika,Surobi
+AF3210,AF32,Hirat,Kushk-e-Kuhna
+AF2703,AF27,Kandahar,Daman
+AF3206,AF32,Hirat,Pashtun Zarghun
+AF2006,AF20,Samangan,Dara-e-Suf-e-Payin
+AF1706,AF17,Badakhshan,Baharak
+AF0907,AF09,Baghlan,Andarab
+AF1205,AF12,Paktika,Sar Rawzah
+AF2504,AF25,Uruzgan,Shahid-e-Hassas
+AF0610,AF06,Nangarhar,Deh Bala
+AF1301,AF13,Paktya,Gardez
+AF2706,AF27,Kandahar,Shah Wali Kot
+AF2104,AF21,Balkh,Charkent
+AF1721,AF17,Badakhshan,Kofab
+AF2901,AF29,Faryab,Maymana
+AF0805,AF08,Panjsher,Anawa
+AF1306,AF13,Paktya,Sayed Karam
+AF3005,AF30,Hilmand,Washer
+AF0304,AF03,Parwan,Sayed Khel
+AF2603,AF26,Zabul,Shinkay
+AF0111,AF01,Kabul,Guldara
+AF1701,AF17,Badakhshan,Fayzabad
+AF1403,AF14,Khost,Gurbuz
+AF2502,AF25,Uruzgan,Dehrawud
+AF2501,AF25,Uruzgan,Tirinkot
+AF1216,AF12,Paktika,Dila
+AF2112,AF21,Balkh,Shortepa
+AF3103,AF31,Badghis,Muqur
+AF1108,AF11,Ghazni,Zanakhan
+AF1601,AF16,Nuristan,Parun
+AF0204,AF02,Kapisa,Hisa-e-Awal-e-Kohistan
+AF0310,AF03,Parwan,Shekh Ali
+AF0903,AF09,Baghlan,Doshi
+AF1714,AF17,Badakhshan,Raghestan
+AF1408,AF14,Khost,Terezayi
+AF2202,AF22,Sar-e-Pul,Sayad
+AF0202,AF02,Kapisa,Hisa-e-Duwum-e-Kohistan
+AF2201,AF22,Sar-e-Pul,Sar-e-Pul
+AF3011,AF30,Hilmand,Reg-i-Khan Nishin
+AF0502,AF05,Logar,Baraki Barak
+AF1906,AF19,Kunduz,Dasht-e-Archi
+AF0902,AF09,Baghlan,Dahana-e-Ghori
+AF0912,AF09,Baghlan,Pul-e-Hisar
+AF1507,AF15,Kunar,Dara-e-Pech
+AF0303,AF03,Parwan,Shinwari
+AF2308,AF23,Ghor,Taywarah
+AF2303,AF23,Ghor,Dawlatyar
+AF1907,AF19,Kunduz,Qala-e-Zal
+AF2608,AF26,Zabul,Atghar
+AF3405,AF34,Nimroz,Khashrod
+AF2404,AF24,Daykundi,Khadir
+AF1002,AF10,Bamyan,Shibar
+AF3010,AF30,Hilmand,Kajaki
+AF1704,AF17,Badakhshan,Yaftal-e-Sufla
+AF2701,AF27,Kandahar,Kandahar
+AF1006,AF10,Bamyan,Panjab
+AF1107,AF11,Ghazni,Andar
+AF2305,AF23,Ghor,Pasaband
+AF0503,AF05,Logar,Charkh
+AF0404,AF04,Maidan Wardak,Chak-e-Wardak
+AF2803,AF28,Jawzjan,Khanaqa
+AF0616,AF06,Nangarhar,Shinwar
+AF1203,AF12,Paktika,Yosuf Khel
+AF1502,AF15,Kunar,Marawara
+AF2106,AF21,Balkh,Balkh
+AF3207,AF32,Hirat,Kushk
+AF2715,AF27,Kandahar,Maruf
+AF1608,AF16,Nuristan,Barg-e-Matal
+AF1001,AF10,Bamyan,Bamyan
+AF0906,AF09,Baghlan,Khinjan
+AF2914,AF29,Faryab,Khan-e-Char Bagh
+AF1506,AF15,Kunar,Shigal
+AF1812,AF18,Takhar,Dasht-e-Qala
+AF2707,AF27,Kandahar,Khakrez
+AF2301,AF23,Ghor,Feroz Koh
+AF1702,AF17,Badakhshan,Argo
+AF2702,AF27,Kandahar,Arghandab
+AF3002,AF30,Hilmand,Nad-e-Ali
+AF2810,AF28,Jawzjan,Qarqin
+AF1807,AF18,Takhar,Kalafgan
+AF2407,AF24,Daykundi,Sang-e-Takht
+AF2003,AF20,Samangan,Khuram Wa Sarbagh
+AF1201,AF12,Paktika,Sharan
+AF2910,AF29,Faryab,Kohistan
+AF2008,AF20,Samangan,Khulm
+AF1717,AF17,Badakhshan,Tagab
+AF0207,AF02,Kapisa,Alasay
+AF3205,AF32,Hirat,Zindajan
+AF1607,AF16,Nuristan,Mandol
+AF1504,AF15,Kunar,Narang
+AF1722,AF17,Badakhshan,Darwaz-e-Payin
+AF0301,AF03,Parwan,Charikar
+AF1814,AF18,Takhar,Khwaja Bahawuddin
+AF3401,AF34,Nimroz,Zaranj
+AF2606,AF26,Zabul,Shah Joi
+AF3007,AF30,Hilmand,Nawzad
+AF1406,AF14,Khost,Nadir Shah Kot
+AF2207,AF22,Sar-e-Pul,Balkhab
+AF1811,AF18,Takhar,Eshkmesh
+AF1111,AF11,Ghazni,Qara Bagh
+AF1007,AF10,Bamyan,Waras
+AF0405,AF04,Maidan Wardak,Saydabad
+AF0409,AF04,Maidan Wardak,Markaz-e-Behsud
+AF1727,AF17,Badakhshan,Darwaz-e-Balla
+AF2809,AF28,Jawzjan,Mardyan
+AF1703,AF17,Badakhshan,Arghanj Khwah
+AF3214,AF32,Hirat,Shindand
+AF0806,AF08,Panjsher,Shutul
+AF0611,AF06,Nangarhar,Pachir Wa Agam
+AF2802,AF28,Jawzjan,Khwaja Dukoh
+AF3202,AF32,Hirat,Injil
+AF0505,AF05,Logar,Mohammad Agha
+AF2807,AF28,Jawzjan,Aqcha
+AF2114,AF21,Balkh,Keshendeh
+AF2102,AF21,Balkh,Nahr-e-Shahi
+AF1103,AF11,Ghazni,Khwaja Umari
+AF1218,AF12,Paktika,Wormamay
+AF3213,AF32,Hirat,Kohsan
+AF2913,AF29,Faryab,Andkhoy
+AF1720,AF17,Badakhshan,Khwahan
+AF0612,AF06,Nangarhar,Dara-e-Nur
+AF0622,AF06,Nangarhar,Dur Baba
+AF1817,AF18,Takhar,Yangi Qala
+AF0911,AF09,Baghlan,Tala Wa Barfak
+AF1902,AF19,Kunduz,Chahar Darah
+AF1215,AF12,Paktika,Giyan
+AF2609,AF26,Zabul,Nawbahar
+AF2007,AF20,Samangan,Dara-e-Suf-e-Bala
+AF0904,AF09,Baghlan,Nahrin
+AF2107,AF21,Balkh,Sholgareh
+AF2906,AF29,Faryab,Shirin Tagab
+AF2905,AF29,Faryab,Bilcheragh
+AF1728,AF17,Badakhshan,Wakhan
+AF1402,AF14,Khost,Mandozayi
+AF0801,AF08,Panjsher,Bazarak
+AF1409,AF14,Khost,Bak
+AF2808,AF28,Jawzjan,Fayzabad
+AF0605,AF06,Nangarhar,Kama
+AF1003,AF10,Bamyan,Sayghan
+AF1901,AF19,Kunduz,Kunduz
+AF1110,AF11,Ghazni,Nawur
+AF2310,AF23,Ghor,Saghar
+AF1119,AF11,Ghazni,Nawa
+AF1117,AF11,Ghazni,Gelan
+AF1515,AF15,Kunar,Nari
+AF3403,AF34,Nimroz,Chakhansur
+AF1407,AF14,Khost,Sabari
+AF1719,AF17,Badakhshan,Shighnan
+AF0407,AF04,Maidan Wardak,Hesa-e-Awal-e-Behsud
+AF0901,AF09,Baghlan,Pul-e-Khumri
+AF2602,AF26,Zabul,Tarnak Wa Jaldak
+AF0908,AF09,Baghlan,Deh Salah
+AF1401,AF14,Khost,Matun
+AF1815,AF18,Takhar,Darqad
+AF0504,AF05,Logar,Khoshi
+AF3101,AF31,Badghis,Qala-e-Naw
+AF1512,AF15,Kunar,Dangam
+AF3216,AF32,Hirat,Chisht-e-Sharif
+AF3303,AF33,Farah,Khak-e-Safed
+AF1004,AF10,Bamyan,Kahmard
+AF2712,AF27,Kandahar,Nesh
+AF3204,AF32,Hirat,Karukh
+AF0402,AF04,Maidan Wardak,Nerkh
+AF2716,AF27,Kandahar,Reg
+AF1508,AF15,Kunar,Bar Kunar
+AF2710,AF27,Kandahar,Maywand
+AF1723,AF17,Badakhshan,Eshkashem
+AF0804,AF08,Panjsher,Khenj
+AF1217,AF12,Paktika,Wazakhah
+AF2408,AF24,Daykundi,Kajran
+AF1207,AF12,Paktika,Zarghun Shahr
+AF0302,AF03,Parwan,Bagram
+AF1118,AF11,Ghazni,Ajristan
+AF3211,AF32,Hirat,Ghoryan
+AF0910,AF09,Baghlan,Burka
+AF0601,AF06,Nangarhar,Jalalabad
+AF3215,AF32,Hirat,Farsi
+AF1809,AF18,Takhar,Khwaja Ghar
+AF2205,AF22,Sar-e-Pul,Sancharak
+AF1505,AF15,Kunar,Sar Kani
+AF0905,AF09,Baghlan,Baghlan-e-Jadid
+AF0614,AF06,Nangarhar,Goshta
+AF2204,AF22,Sar-e-Pul,Sozmaqala
+AF2708,AF27,Kandahar,Arghestan
+AF3107,AF31,Badghis,Ghormach
+AF2801,AF28,Jawzjan,Shiberghan
+AF0113,AF01,Kabul,Estalef
+AF2108,AF21,Balkh,Chemtal
+AF1707,AF17,Badakhshan,Darayem
+AF3009,AF30,Hilmand,Musa Qala
+AF0506,AF05,Logar,Kharwar
+AF0603,AF06,Nangarhar,Surkh Rod
+AF2203,AF22,Sar-e-Pul,Kohestanat
+AF0102,AF01,Kabul,Paghman
+AF1810,AF18,Takhar,Rostaq
+AF1724,AF17,Badakhshan,Shaki
+AF2605,AF26,Zabul,Arghandab
+AF1005,AF10,Bamyan,Yakawlang
+AF0103,AF01,Kabul,Chahar Asyab
+AF3104,AF31,Badghis,Qadis
+AF0110,AF01,Kabul,Kalakan
+AF2907,AF29,Faryab,Qaysar
+AF2004,AF20,Samangan,Feroz Nakhchir
+AF0507,AF05,Logar,Azra
+AF0915,AF09,Baghlan,Fereng Wa Gharu
+AF2601,AF26,Zabul,Qalat
+AF3310,AF33,Farah,Gulistan
+AF1715,AF17,Badakhshan,Keshem
+AF1206,AF12,Paktika,Omna
+AF1405,AF14,Khost,Musa Khel
+AF2909,AF29,Faryab,Dawlat Abad
+AF0114,AF01,Kabul,Qara Bagh
+AF3102,AF31,Badghis,Ab Kamari
+AF3209,AF32,Hirat,Adraskan

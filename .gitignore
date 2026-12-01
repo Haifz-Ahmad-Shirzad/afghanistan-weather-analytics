@@ -31,3 +31,13 @@ Old/
 .DS_Store
 Thumbs.db
 .vscode/
+
+
+@'
+
+# Approved reference datasets
+!/OLTP/data/all-flat.csv
+!/OLTP/data/afghanistan_districts.csv
+!/OLTP/DataGenerationV2/reference/weather_stations_reference.csv
+'@ | Add-Content -LiteralPath "$Destination\.gitignore"
+

@@ -1,0 +1,6 @@
+USE AfghanistanWeatherOLTP;
+GO
+
+DBCC CHECKDB ('AfghanistanWeatherOLTP')
+WITH NO_INFOMSGS, ALL_ERRORMSGS;
+GO
