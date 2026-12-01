@@ -1,10 +1,11 @@
+import os
 from datetime import datetime
 from pathlib import Path
 
 # Database connection
-SERVER = "Hafiz-Ahmad-PC"
-DATABASE = "AfghanistanWeatherOLTP"
-DRIVER = "ODBC Driver 17 for SQL Server"
+SERVER = os.getenv("WEATHER_SQL_SERVER", "localhost")
+DATABASE = os.getenv("WEATHER_SQL_DATABASE", "AfghanistanWeatherOLTP")
+DRIVER = os.getenv("WEATHER_SQL_DRIVER", "ODBC Driver 17 for SQL Server")
 
 CONNECTION_STRING = (
     f"DRIVER={{{DRIVER}}};"
