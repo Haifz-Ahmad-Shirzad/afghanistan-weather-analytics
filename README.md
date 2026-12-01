@@ -91,6 +91,7 @@ These commands prepare the Python environment only. They do not create or popula
 
 ## Documentation
 
+- [Execution order and safety gates](docs/execution-order.md)
 - [Documentation index](docs/README.md)
 - [Architecture](docs/architecture.md)
 - [Data sources and attribution](docs/data-sources.md)
