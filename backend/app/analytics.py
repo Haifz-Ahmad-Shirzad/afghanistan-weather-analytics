@@ -1,7 +1,6 @@
 import csv
-import math
 from datetime import date
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal
 
 MEASURES = {
     "temperature": ("TemperatureSum", "TemperatureValidCount"),
@@ -26,7 +25,7 @@ def read_rows(path):
         for x in reader:
             day = date.fromisoformat(x["FullDate"])
             key = (int(x["StationKey"]), day)
-            if key in seen or not 2021 <= day.year <= 2025:
+            if key[0] <= 0 or key in seen or not 2021 <= day.year <= 2025:
                 raise ValueError("Duplicate or out-of-period station-day")
             seen.add(key)
             n = int(x["ObservationCount"])
@@ -42,7 +41,7 @@ def read_rows(path):
                 if not 0 <= count <= n or (count and not x[s].strip()):
                     raise ValueError("Invalid valid count or missing sum")
                 total = Decimal(x[s] or "0")
-                if not total.is_finite() or (not count and total != 0) or (k!="temperature" and total<0):
+                if not total.is_finite() or abs(total) > Decimal("1000000") or (not count and total != 0) or (k!="temperature" and total<0):
                     raise ValueError("Invalid measurement sum")
                 row[k] = (total,count)
             rows.append(row)
